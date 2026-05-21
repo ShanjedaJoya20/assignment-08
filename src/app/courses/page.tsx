@@ -70,7 +70,7 @@ export default function CoursesPage() {
           <Loader />
         ) : filtered.length === 0 ? (
           <div className="text-center py-20">
-            <p className="text-gray-500 text-lg">No courses found matching "{searchQuery}"</p>
+            <p className="text-gray-500 text-lg">No courses found matching &ldquo;{searchQuery}&rdquo;</p>
             <button
               onClick={() => handleSearch("")}
               className="mt-4 text-indigo-600 font-medium hover:text-indigo-700"

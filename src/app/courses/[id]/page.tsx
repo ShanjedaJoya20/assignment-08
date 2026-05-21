@@ -4,7 +4,6 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import { getCourseById } from "@/lib/course-data";
 import AuthGuard from "@/components/AuthGuard";
-import Loader from "@/components/Loader";
 import toast from "react-hot-toast";
 
 function CourseDetailsContent() {

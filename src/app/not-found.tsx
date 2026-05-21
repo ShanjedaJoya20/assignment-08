@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function NotFound() {
   return (
     <div className="min-h-[70vh] flex items-center justify-center px-4">
@@ -7,7 +9,7 @@ export default function NotFound() {
         <p className="text-gray-600 mb-8 max-w-md mx-auto">
           Oops! The page you are looking for does not exist or has been moved.
         </p>
-        <a
+        <Link
           href="/"
           className="inline-flex items-center gap-2 bg-indigo-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-indigo-700 transition-colors"
         >
@@ -15,7 +17,7 @@ export default function NotFound() {
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
           </svg>
           Go Home
-        </a>
+        </Link>
       </div>
     </div>
   );
